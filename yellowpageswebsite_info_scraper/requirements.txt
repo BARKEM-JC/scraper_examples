@@ -1,0 +1,13 @@
+firecrawl
+pydantic
+requests
+fake-useragent
+Scrapy
+tldextract
+tqdm
+itemloaders
+w3lib
+itemadapter
+Twisted
+pandas
+chardet

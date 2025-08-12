@@ -1,0 +1,17 @@
+don't include emails:
+sentry.wixpress.com
+sentry.io
+sentry-next.wixpress.com
+email.com
+example.com
+mailservice.com
+domain.com
+.webp
+.jpg
+.jpeg
+.png
+.svg
+
+clean text:
+%20
+u003e
